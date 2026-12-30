@@ -1,0 +1,149 @@
+:root {
+    --chat--color--primary: #355c45;
+    --chat--color--primary-shade-50: #284534;
+    --chat--color--primary--shade-100: #203c2d;
+    --chat--color--secondary: #355c45;
+    --chat--color-primary: #355c45;
+    --chat--color-primary-shade-50: #284534;
+    --chat--color-primary-shade-100: #203c2d;
+    --chat--color-secondary: #355c45;
+    --chat--color-secondary-shade-50: #284534;
+    --chat--color-white: #fffefa;
+    --chat--color-light: #f5f4ed;
+    --chat--color-light-shade-50: #e9e8df;
+    --chat--color-light-shade-100: #d9d9cf;
+    --chat--color-medium: #d0d2c8;
+    --chat--color-dark: #242a24;
+    --chat--color-disabled: #a4a79e;
+    --chat--color-typing: #5b625b;
+
+    --chat--font-family: 'Instrument Sans', 'Segoe UI', sans-serif;
+    --chat--spacing: 14px;
+    --chat--border-radius: 16px;
+    --chat--transition-duration: 180ms;
+
+    --chat--window--width: min(390px, calc(100vw - 32px));
+    --chat--window--height: min(620px, calc(100dvh - 104px));
+    --chat--window--bottom: 20px;
+    --chat--window--right: 20px;
+    --chat--window--z-index: 1000;
+    --chat--window--border: 1px solid #e5e5dc;
+    --chat--window--border-radius: 20px;
+    --chat--window--margin-bottom: 12px;
+
+    --chat--header--padding: 20px;
+    --chat--header--background: #355c45;
+    --chat--header--color: #fffefa;
+    --chat--header--border-bottom: 0;
+    --chat--heading--font-size: 18px;
+    --chat--subtitle--font-size: 13px;
+    --chat--subtitle--line-height: 1.5;
+
+    --chat--message--font-size: 14px;
+    --chat--message--padding: 11px 14px;
+    --chat--message--border-radius: 16px;
+    --chat--message-line-height: 1.55;
+    --chat--message--margin-bottom: 10px;
+    --chat--message--bot--background: #fffefa;
+    --chat--message--bot--color: #242a24;
+    --chat--message--bot--border: 1px solid #e9e8df;
+    --chat--message--user--background: #355c45;
+    --chat--message--user--color: #fffefa;
+    --chat--message--user--border: 0;
+    --chat--messages-list--padding: 16px;
+
+    --chat--toggle--size: 56px;
+    --chat--toggle--width: 56px;
+    --chat--toggle--height: 56px;
+    --chat--toggle--border-radius: 50%;
+    --chat--toggle--background: #355c45;
+    --chat--toggle--hover--background: #284534;
+    --chat--toggle--active--background: #203c2d;
+    --chat--toggle--color: #fffefa;
+
+    --chat--textarea--height: 48px;
+    --chat--textarea--max-height: 120px;
+    --chat--input--padding: 10px 12px;
+    --chat--input--background: #fffefa;
+    --chat--input--text-color: #242a24;
+    --chat--input--border: 1px solid #e5e5dc;
+    --chat--input--border-active: 1px solid #355c45;
+    --chat--input--send--button--background: #355c45;
+    --chat--input--send--button--color: #fffefa;
+    --chat--input--send--button--background-hover: #284534;
+    --chat--input--send--button--color-hover: #fffefa;
+
+    --chat--body--background: #f5f4ed;
+    --chat--footer--background: #fffefa;
+    --chat--footer--color: #242a24;
+}
+
+.chat-window-wrapper {
+    top: auto;
+    right: max(18px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
+    max-height: calc(100dvh - 36px);
+}
+
+.chat-window {
+    transform-origin: bottom right;
+    box-shadow: 0 18px 55px rgb(36 42 36 / 18%);
+}
+
+.chat-window-toggle {
+    box-shadow: 0 8px 24px rgb(36 42 36 / 22%);
+}
+
+.support-admin-message {
+    width: fit-content;
+    max-width: min(86%, 290px);
+    margin: 0 0 10px;
+    padding: 10px 13px;
+    border: 1px solid #dce5d9;
+    border-radius: 14px 14px 14px 4px;
+    color: #242a24;
+    background: #fffefa;
+    box-shadow: 0 2px 8px rgb(36 42 36 / 6%);
+    overflow-wrap: anywhere;
+}
+
+.support-admin-message-sender {
+    display: block;
+    margin-bottom: 4px;
+    color: #355c45;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.support-admin-message-body {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.support-message-time {
+    display: block;
+    margin-top: 5px;
+    color: rgb(36 42 36 / 58%);
+    font-size: 10px;
+    line-height: 1.2;
+    text-align: right;
+}
+
+.support-admin-message .support-message-time {
+    color: rgb(36 42 36 / 56%);
+}
+
+.chat-message-from-user > .support-message-time {
+    color: rgb(255 254 250 / 76%);
+}
+
+@media (max-width: 480px) {
+    .chat-window-wrapper {
+        top: auto;
+        right: max(12px, env(safe-area-inset-right));
+        bottom: max(12px, env(safe-area-inset-bottom));
+        max-height: calc(100dvh - 24px);
+    }
+}
